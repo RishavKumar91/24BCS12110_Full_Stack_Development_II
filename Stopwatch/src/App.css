@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: #0f172a;
+  color: #f8fafc;
+}
+
+.stopwatch-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.stopwatch-card {
+  background-color: #1e293b;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  width: 100%;
+  max-width: 420px;
+}
+
+.stopwatch-card h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1.5rem;
+  color: #e2e8f0;
+}
+
+.time-display {
+  background-color: #0f172a;
+  padding: 1.5rem;
+  border-radius: 12px;
+  margin-bottom: 1.5rem;
+  border: 1px solid #334155;
+  font-family: monospace;
+  font-size: 3rem;
+  font-weight: 700;
+  color: #38bdf8;
+  letter-spacing: 2px;
+}
+
+.btn-group {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.btn {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s, transform 0.1s;
+}
+
+.btn:active {
+  transform: scale(0.96);
+}
+
+.start {
+  background-color: #22c55e;
+  color: white;
+}
+.start:hover {
+  background-color: #16a34a;
+}
+
+.pause {
+  background-color: #eab308;
+  color: #0f172a;
+}
+.pause:hover {
+  background-color: #ca8a04;
+}
+
+.reset {
+  background-color: #64748b;
+  color: white;
+}
+.reset:hover {
+  background-color: #475569;
+}

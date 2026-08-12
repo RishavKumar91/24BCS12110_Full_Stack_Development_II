@@ -1,0 +1,212 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f8fc;
+  color: #333;
+}
+
+
+/* Main heading */
+
+h1 {
+  text-align: center;
+  background: #2563eb;
+  color: white;
+  padding: 25px;
+  font-size: 32px;
+  letter-spacing: 1px;
+}
+
+
+
+/* Navbar */
+
+.navbar {
+
+  width: 85%;
+  max-width: 900px;
+
+  margin: 25px auto;
+
+  background: white;
+
+  padding: 20px;
+
+  border-radius: 12px;
+
+  border: 1px solid #e5e7eb;
+
+  text-align: center;
+
+}
+
+
+.navbar h2 {
+
+  color: #2563eb;
+
+  margin-bottom: 10px;
+
+}
+
+
+.navbar p {
+
+  font-size: 17px;
+
+  margin: 6px;
+
+}
+
+
+
+/* Dashboard */
+
+.dashboard {
+
+  width: 85%;
+
+  max-width: 1000px;
+
+  margin: auto;
+
+  text-align: center;
+
+}
+
+
+
+.dashboard h2 {
+
+  margin: 25px 0;
+
+  color: #222;
+
+}
+
+
+
+/* Course section */
+
+.course-container {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 25px;
+
+  flex-wrap: wrap;
+
+  margin-top: 20px;
+
+}
+
+
+
+.course-card {
+
+  background: white;
+
+  width: 260px;
+
+  padding: 25px;
+
+  border-radius: 12px;
+
+  border: 1px solid #e5e7eb;
+
+  text-align: center;
+
+}
+
+
+
+.course-card h3 {
+
+  color: #2563eb;
+
+  margin-bottom: 15px;
+
+}
+
+
+.course-card p {
+
+  font-size: 18px;
+
+  font-weight: bold;
+
+  margin-bottom: 20px;
+
+}
+
+
+
+/* Buttons */
+
+.course-card button {
+
+  width: 100%;
+
+  padding: 12px;
+
+  background: #2563eb;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 8px;
+
+  font-size: 16px;
+
+  cursor: pointer;
+
+}
+
+
+.course-card button:hover {
+
+  background: #1d4ed8;
+}
+.course-card button:disabled {
+  background: gray;
+  cursor: not-allowed;
+}
+.profile {
+  background: white;
+  width: 350px;
+  margin: 35px auto;
+  padding: 25px;
+  border-radius: 12px;
+  border: 1px solid #e5e7eb;
+  text-align: left;
+}
+
+.profile h2 {
+  text-align: center;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+.profile p {
+  margin: 12px 0;
+  font-size: 16px;
+}
+@media(max-width:700px){
+  h1 {
+    font-size: 24px;
+  }
+  .dashboard,.navbar {
+    width: 95%;
+  }
+  .course-card {
+    width: 90%;
+  }
+}
